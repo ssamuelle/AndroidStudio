@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Myapp02LL</string>
+    <string name="tv_aktivita">Aktivita</string>
+    <string name="tv_meno">Meno</string>
+    <string name="tv_priezvisko">Priezvisko</string>
+    <string name="tv_trieda">Trieda</string>
+
+</resources>
