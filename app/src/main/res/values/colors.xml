@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_aktivita">#800020</color>
+    <color name="tv_ahoj">#FF8DA1</color>
+    <color name="tv_meno">#8FD9FB</color>
+    <color name="tv_priezvisko">#873260</color>
+    <color name="tv_trieda">#2E8B57</color>
+</resources>
