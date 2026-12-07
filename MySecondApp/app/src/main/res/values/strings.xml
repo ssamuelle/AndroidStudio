@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MojaApp</string>
+    <string name="tv_profil">Môj profil</string>
+    <string name="tv_vitaj">Vitaj</string>
+    <string name="tv_lavy">Ľavý</string>
+    <string name="tv_stred">Stred</string>
+    <string name="tv_pravy">Pravý</string>
+    <string name="tv_koniec">Koniec</string>
+</resources>

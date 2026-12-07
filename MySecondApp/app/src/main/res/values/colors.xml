@@ -1,0 +1,8 @@
+<resources>
+    <color name="tv_profil">#FFEB3B</color>
+    <color name="tv_vitaj">#4CAF50</color>
+    <color name="tv_lavy">#2196F3</color>
+    <color name="tv_stred">#FF9800</color>
+    <color name="tv_pravy">#F48FB1</color>
+    <color name="tv_koniec">#BDBDBD</color>
+</resources>
