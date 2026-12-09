@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#7467"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_zaneta"
+        android:background="#8724"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:layout_marginBottom="15dp"
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#7947"
+        android:orientation="horizontal"
+        android:layout_margin="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="162dp"
+            android:layout_gravity="start"
+            android:layout_margin="10dp"
+            android:layout_weight="2"
+            android:background="@color/tv_IST"
+            android:gravity="center"
+            android:text="@string/tv_ist"
+            android:textSize="24sp"
+
+        <TextView
+            android:layout_width="108dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="10dp"
+            android:layout_weight="1"
+            android:background="@color/tv_4B"
+            android:gravity="center"
+            android:text="@string/tv_4B"
+            android:textSize="24sp"
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_weight="1"
+            android:background="@color/tv_PRG"
+            android:gravity="center"
+            android:text="@string/tv_prg"
+            android:textSize="24sp"
+            android:layout_margin="10dp"
+
+    </LinearLayout
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:orientation="vertical"
+        android:layout_margin="20dp">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_stdv"
+            android:gravity="center"
+            android:background="@color/tv_stdv"
+            android:layout_weight="1"
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:text="@string/tv_priemer"
+            android:background="@color/tv_priemer"
+            android:layout_weight="1"
+            android:layout_marginTop="10dp"
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/tv_159"
+            android:background="@color/tv_159"
+            android:layout_weight="2"
+            android:layout_marginTop="10dp"
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:text="@string/tv_vmh"
+            android:background="@color/tv_vmh"
+            android:layout_weight="1"
+            android:layout_marginTop="10dp"
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/tv_39"
+            android:background="@color/tv_39"
+            android:layout_weight="2"
+            android:layout_marginTop="10dp"
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:orientation="horizontal"
+        android:layout_margin="20dp">
+
+        <TextView
+            android:layout_width="189dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1"
+            android:layout_gravity="center"
+            android:background="@color/tv_predchadzajuci"
+            android:gravity="center"
+            android:text="@string/tv_predhadzajuci"
+            android:layout_marginRight="30dp"
+
+        <TextView
+            android:layout_width="177dp"
+            android:layout_height="98dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1"
+            android:layout_gravity="center"
+            android:background="@color/tv_dalsi"
+            android:gravity="center"
+            android:text="@string/tv_dalsi"
+
+
+    </LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="tv_IST">#009688</color>
+    <color name="tv_4B">#009688</color>
+    <color name="tv_PRG">#009688</color>
+    <color name="tv_stdv">#C3A690D9</color>
+    <color name="tv_priemer">#CB8E6D9B</color>
+    <color name="tv_159">#C3A690D9</color>
+    <color name="tv_priemer">#CB8E6D9B</color>
+    <color name="tv_vmh">#CB8E6D9B</color>
+    <color name="tv_39">#C3A690D9</color>
+    <color name="tv_predchadzajuci">#8BC34A</color>
+    <color name="tv_dalsi">#8BC34A</color>
+
+
+</resources>

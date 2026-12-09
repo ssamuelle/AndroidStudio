@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Amaterasu</string>
+    <string name="tv_zaneta">Žaneta pekná</string>
+    <string name="tv_ist">IST</string>
+    <string name="tv_4B">4.B</string>
+    <string name="tv_prg">PRG</string>
+    <string name="tv_stdv">študijné výsledky</string>
+    <string name="tv_priemer">priemer</string>
+    <string name="tv_vmh">vymeškané hodiny</string>
+    <string name="tv_159">159</string>
+    <string name="tv_39">39</string>
+    <string name="tv_predhadzajuci">predchadzajúci</string>
+    <string name="tv_dalsi">dalsi</string>
+
+
+</resources>
